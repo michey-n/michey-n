@@ -7,67 +7,44 @@ I build practical, user-first software across **UI/UX, full-stack web, mobile, a
 
 ---
 
-### Tech Stack
+<h3 align="center">Tech Stack</h3>
 
-**Languages**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+| Languages | Frameworks & Libraries |
+| :--- | :--- |
+| ![Java](https://img.shields.io/badge/Java-24283B?style=flat-square&logo=openjdk&logoColor=70A5FD) ![Python](https://img.shields.io/badge/Python-24283B?style=flat-square&logo=python&logoColor=70A5FD) ![C++](https://img.shields.io/badge/C++-24283B?style=flat-square&logo=cplusplus&logoColor=70A5FD) ![C#](https://img.shields.io/badge/C%23-24283B?style=flat-square&logo=dotnet&logoColor=70A5FD) ![TypeScript](https://img.shields.io/badge/TypeScript-24283B?style=flat-square&logo=typescript&logoColor=70A5FD) ![JavaScript](https://img.shields.io/badge/JavaScript-24283B?style=flat-square&logo=javascript&logoColor=70A5FD) ![Dart](https://img.shields.io/badge/Dart-24283B?style=flat-square&logo=dart&logoColor=70A5FD) ![SQL](https://img.shields.io/badge/SQL-24283B?style=flat-square&logo=postgresql&logoColor=70A5FD) ![HTML5](https://img.shields.io/badge/HTML5-24283B?style=flat-square&logo=html5&logoColor=70A5FD) ![CSS3](https://img.shields.io/badge/CSS3-24283B?style=flat-square&logo=css&logoColor=70A5FD) | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-24283B?style=flat-square&logo=spring-boot&logoColor=70A5FD) ![Node.js](https://img.shields.io/badge/Node.js-24283B?style=flat-square&logo=nodedotjs&logoColor=70A5FD) ![React Native](https://img.shields.io/badge/React_Native-24283B?style=flat-square&logo=react&logoColor=70A5FD) ![Flutter](https://img.shields.io/badge/Flutter-24283B?style=flat-square&logo=flutter&logoColor=70A5FD) ![Firebase](https://img.shields.io/badge/Firebase-24283B?style=flat-square&logo=firebase&logoColor=70A5FD) |
 
-**Frameworks & Libraries**  
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**Databases & Cloud**  
-![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![ObjectDB](https://img.shields.io/badge/ObjectDB-4A5568?style=for-the-badge)
-![BaseX](https://img.shields.io/badge/BaseX-4A5568?style=for-the-badge)
-
-**Systems, Security & Tooling**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Snort](https://img.shields.io/badge/Snort-333333?style=for-the-badge)
-![TCP Raw Sockets](https://img.shields.io/badge/TCP_Raw_Sockets-333333?style=for-the-badge)
-![Doxygen](https://img.shields.io/badge/Doxygen-2C4AA8?style=for-the-badge&logo=doxygen&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+| Databases & Cloud | Systems, Security & Tooling |
+| :--- | :--- |
+| ![Azure](https://img.shields.io/badge/Azure-24283B?style=flat-square&logo=azuredevops&logoColor=70A5FD) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24283B?style=flat-square&logo=postgresql&logoColor=70A5FD) ![MongoDB](https://img.shields.io/badge/MongoDB-24283B?style=flat-square&logo=mongodb&logoColor=70A5FD) ![Neo4j](https://img.shields.io/badge/Neo4j-24283B?style=flat-square&logo=neo4j&logoColor=70A5FD) ![ObjectDB](https://img.shields.io/badge/ObjectDB-24283B?style=flat-square&logo=databricks&logoColor=70A5FD) ![BaseX](https://img.shields.io/badge/BaseX-24283B?style=flat-square&logo=xml&logoColor=70A5FD) | ![Git](https://img.shields.io/badge/Git-24283B?style=flat-square&logo=git&logoColor=70A5FD) ![CI/CD](https://img.shields.io/badge/CI%2FCD-24283B?style=flat-square&logo=githubactions&logoColor=70A5FD) ![Wireshark](https://img.shields.io/badge/Wireshark-24283B?style=flat-square&logo=wireshark&logoColor=70A5FD) ![Snort](https://img.shields.io/badge/Snort-24283B?style=flat-square&logo=shield&logoColor=70A5FD) ![TCP Sockets](https://img.shields.io/badge/TCP_Sockets-24283B?style=flat-square&logo=linux&logoColor=70A5FD) ![Doxygen](https://img.shields.io/badge/Doxygen-24283B?style=flat-square&logo=doxygen&logoColor=70A5FD) ![VS Code](https://img.shields.io/badge/VS_Code-24283B?style=flat-square&logo=vscodium&logoColor=70A5FD) |
 
 ---
 
-### Highlighted Projects
+<h3 align="center">Highlighted Projects</h3>
 
 * **Municipal Process Automation (MPA)** | *Full-Stack Developer*  
   Web platform digitalizing municipal service delivery across residents, dispatchers, and field workers. Built with **Spring Boot, Node.js, Azure, and SQL** with real-time task synchronization.
 * **Supa Neighbour** | *Frontend Developer & UI/UX Engineer*  
   Cross-platform community task-management mobile app built with **Flutter, React Native, Node.js, and Firebase** inside an Agile Scrum workflow.
-* **Compiler** | *Software Engineer*  
-  ...
-* **Online Course Website** | *UI/UX Engineer*  
-  ...
 * **Design Patterns & Automated Docs** | *Core Contributor*  
   Object-oriented **C++** system implementing creational, structural, and behavioral design patterns with automated **Doxygen** documentation.
 
 ---
 
-### Beyond Code
-* **IT Lab Assistant** at UP Engineering Labs
-* **Academic Tutor & Peer Mentor** 
-* **Creative Writer**
+<h3 align="center">GitHub Metrics</h3>
+
+<div align="center">
+
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=michey-n&show_icons=true&theme=tokyonight&hide_border=true)
+
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=michey-n&layout=compact&theme=tokyonight&hide_border=true&hide=html,css,tex,postscript)
+
+</div>
+
 ---
 
-### Connect with Me
-* **LinkedIn:** [Michelle Njoroge](https://www.linkedin.com/in/michelle-njoroge-12264a209)
-* **Email:** micheyn83work@gmail.com
+<h3 align="center">Connect with Me</h3>
+
+<div align="center">
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&logo=linkedin&logoColor=BF91F3)](https://www.linkedin.com/in/michelle-njoroge-12264a209)
+  [![Email](
