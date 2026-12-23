@@ -45,6 +45,10 @@ I build practical, user-first software across **UI/UX, full-stack web, mobile, a
 <h3 align="center">Connect with Me</h3>
 
 <div align="center">
-
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&logo=linkedin&logoColor=BF91F3)](https://www.linkedin.com/in/michelle-njoroge-12264a209)
-  [![Email](
+  <a href="https://www.linkedin.com/in/michelle-njoroge-12264a209">
+    <img src="https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&logo=linkedin&logoColor=BF91F3" alt="LinkedIn" />
+  </a>
+  <a href="mailto:micheyn83work@gmail.com">
+    <img src="https://img.shields.io/badge/Email-24283B?style=for-the-badge&logo=gmail&logoColor=BF91F3" alt="Email" />
+  </a>
+</div>
