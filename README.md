@@ -69,5 +69,5 @@ I build practical, user-first software across **UI/UX, full-stack web, mobile, a
 ---
 
 ### Connect with Me
-* **LinkedIn:** [linkedin.com/in/michelle-njoroge-12264a209](https://www.linkedin.com/in/michelle-njoroge-12264a209)
+* **LinkedIn:** [Michelle Njoroge](https://www.linkedin.com/in/michelle-njoroge-12264a209)
 * **Email:** micheyn83work@gmail.com
